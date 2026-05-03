@@ -1,0 +1,24 @@
+{
+  "name": "@vigilant-spoon/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@vigilant-spoon/db": "workspace:*",
+    "@vigilant-spoon/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@vigilant-spoon/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
